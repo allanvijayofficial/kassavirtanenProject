@@ -1,0 +1,182 @@
+/* Task Card Styles */
+
+.task-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  opacity: 1;
+}
+
+.task-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.task-card.deleted {
+  opacity: 0.5;
+  background-color: #f5f5f5;
+}
+
+.card-header {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.type-badge,
+.priority-badge {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 3px;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.type-badge.type-bug {
+  background-color: #ef4444;
+}
+
+.type-badge.type-feature {
+  background-color: #3b82f6;
+}
+
+.type-badge.type-enhancement {
+  background-color: #8b5cf6;
+}
+
+.type-badge.type-research {
+  background-color: #06b6d4;
+}
+
+.priority-badge.priority-low {
+  background-color: #22c55e;
+}
+
+.priority-badge.priority-medium {
+  background-color: #f59e0b;
+}
+
+.priority-badge.priority-high {
+  background-color: #ef4444;
+}
+
+.priority-badge.priority-critical {
+  background-color: #7f1d1d;
+}
+
+.task-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  line-height: 1.4;
+}
+
+.task-description {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+.subtasks-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.progress-text {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.progress-bar {
+  height: 4px;
+  background-color: #e5e7eb;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #4CAF50;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.due-date {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.due-date.overdue {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.assignee {
+  font-size: 0.85rem;
+  color: #666;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.type-field {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.type-field .label {
+  font-weight: 600;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edit-btn:hover {
+  background-color: #e3f2fd;
+  border-color: #2196f3;
+}
+
+.delete-btn:hover {
+  background-color: #ffebee;
+  border-color: #f44336;
+}
+
+.edit-btn:active,
+.delete-btn:active {
+  transform: scale(0.95);
+}
